@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>Ko Olina Chaos!</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="gameCanvas"></canvas>
+  <div id="ui">
+
+    <div id="screen-title" class="screen active">
+      <div class="episode-badge">EPISODE 2</div>
+      <h1>🦉 Ko Olina<br>Chaos!</h1>
+      <p class="subtitle">Starring Amelia the Owl</p>
+      <p class="flavor">Beach day at Ko Olina!<br>Mom <em>and</em> Dad want to put sunscreen on you…<br>🌴 Find the shade to hide! 🌴</p>
+      <button id="btn-start" class="btn">Run for it!</button>
+    </div>
+
+    <div id="screen-game" class="screen">
+      <div id="hud">
+        <span id="hud-time">⏱ 0s</span>
+        <span id="hud-room"></span>
+        <span id="hud-hide">🌴 READY</span>
+        <span id="hud-lives">🦉🦉🦉🦉</span>
+      </div>
+      <div id="dpad">
+        <button class="dpad-btn" id="btn-up">▲</button>
+        <div class="dpad-row">
+          <button class="dpad-btn" id="btn-left">◀</button>
+          <div class="dpad-center"></div>
+          <button class="dpad-btn" id="btn-right">▶</button>
+        </div>
+        <button class="dpad-btn" id="btn-down">▼</button>
+      </div>
+      <button id="btn-hide" class="hide-btn">🌴<br>HIDE</button>
+    </div>
+
+    <div id="screen-minigame" class="screen">
+      <h2>Sunscreen attack! 🧴</h2>
+      <p>Tap the sunscreen blobs before they splat!</p>
+      <div id="blob-area"></div>
+      <div id="minigame-score">Dodged: <span id="blob-count">0</span></div>
+      <div id="minigame-timer">Time: <span id="mg-timer">12</span>s</div>
+    </div>
+
+    <div id="screen-gameover" class="screen">
+      <h2 id="go-title">Sunscreen time! 🧴</h2>
+      <p id="go-message"></p>
+      <p id="go-score"></p>
+      <button id="btn-retry" class="btn">Run Again!</button>
+    </div>
+
+  </div>
+  <script src="sounds.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
